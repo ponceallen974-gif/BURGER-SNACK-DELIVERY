@@ -31,7 +31,7 @@ typedef struct {
     int ewallet;
 } Payment;
 
-/* ---------- Input and helpers ---------- */
+
 
 void readLine(const char *prompt, char *buf, int size) {
     printf("%s", prompt);
@@ -72,8 +72,6 @@ void loading(const char *text) {
     }
     printf("\n");
 }
-
-/* ---------- Menu and ordering ---------- */
 
 void showMenu(const char *title, const Item items[], int size) {
     printf("\n ____________________________________\n");
