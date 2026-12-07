@@ -17,7 +17,9 @@ eugenemain.c - the main program and the menu
 order.h - the menu, taking orders, and the input helpers
 payment.h - everything about payment and the OTP
 receipt.h - printing the receipt, saving it, and viewing order history
+
 How to run it
+
 Put all 4 files in the same folder, then compile eugenemain.c:
 
 gcc eugenemain.c -o order
