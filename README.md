@@ -35,5 +35,3 @@ To see your old orders, type 2 in the main menu.
 Good to know
 
 The GCash and PayMaya payments are only a simulation, so no real money is used. The OTP is shown on the screen instead of being sent to a phone.
-Compose
-Write to Eugene Clarito
