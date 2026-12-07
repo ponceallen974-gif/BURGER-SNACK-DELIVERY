@@ -18,7 +18,7 @@ order.h - the menu, taking orders, and the input helpers
 payment.h - everything about payment and the OTP
 receipt.h - printing the receipt, saving it, and viewing order history
 How to run it
-Put all 4 files in the same folder, then compile Eugenegwapo.c:
+Put all 4 files in the same folder, then compile eugenemain.c:
 
 gcc eugenemain.c -o order
 ./order
@@ -32,6 +32,7 @@ The program asks if you want to add drinks. Type yes or no.
 Choose how you want to pay. For GCash or PayMaya, type an 11-digit number that starts with 09, then type the OTP shown on the screen.
 Your receipt shows up and gets saved in Receipts.txt.
 To see your old orders, type 2 in the main menu.
+
 Good to know
 
 The GCash and PayMaya payments are only a simulation, so no real money is used. The OTP is shown on the screen instead of being sent to a phone.
